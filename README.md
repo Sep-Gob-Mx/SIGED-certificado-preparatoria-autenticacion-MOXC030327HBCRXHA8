@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-MOXC030327HBCRXHA8
+MOXC030327HBCRXHA8
